@@ -86,9 +86,10 @@ body{ margin:0; background:var(--bionic-bg); }
   .col--half{ flex:1 1 75%; max-width:75%; }
   .image{ aspect-ratio:2/1; height:auto; }
   .text{ flex-direction:row; gap:24px; padding-top:3rem; }
-  .app{ flex:1 1 0; }
+  /* Each app is a column; badges are pushed to the bottom so they line up across both apps */
+  .app{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; }
   .app + .app{ margin-top:0; padding-top:0; border-top:0; padding-left:24px; border-left:1px solid var(--divider); }
-  .links{ margin-top:1.5rem; }
+  .links{ margin-top:auto; padding-top:1.5rem; }
   .links svg{ height:2.75rem; }
 }
 @media (max-width:999px){
@@ -106,7 +107,7 @@ body{ margin:0; background:var(--bionic-bg); }
   .text{ flex-direction:column; gap:0; padding-top:2rem; text-align:center; }  /* [live] padding/gap */
   .app + .app{ margin-top:2rem; padding-top:2rem; padding-left:0; border-left:0; border-top:1px solid var(--divider); }
   .app p{ text-align:center; }                                         /* [live] */
-  .links{ justify-content:center; margin-top:1.5rem; gap:.75rem; }     /* [live] centred */
+  .links{ justify-content:center; margin-top:0; padding-top:1.5rem; gap:.75rem; }     /* [live] centred */
   .links svg{ height:3rem; }
 }
 </style>
